@@ -122,7 +122,7 @@ function initStatisticsOnScroll() {
                     animateCounter('studentsCount', 2500, 1200);
                     animateCounter('facultyCount', 180, 1200);
                     animateCounter('departmentsCount', 12, 1200);
-                    animateCounter('alumniCount', 8500, 1200);
+                    animateCounter('alumniCount', 1000, 1200);
                 }, 300);
                 
                 animated = true;
