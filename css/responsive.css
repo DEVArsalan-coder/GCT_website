@@ -1,0 +1,319 @@
+/* responsive.css - Responsive Styles for GCT Bhakkar Website */
+
+/* Large devices (desktops, less than 1200px) */
+@media (max-width: 1199.98px) {
+    .carousel-caption h1 {
+        font-size: 2.8rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 1.1rem;
+    }
+    
+    .principal-photo {
+        width: 250px;
+        height: 320px;
+    }
+}
+
+/* Medium devices (tablets, less than 992px) */
+@media (max-width: 991.98px) {
+    body {
+        padding-top: 70px;
+    }
+    
+    .carousel-caption h1 {
+        font-size: 2.5rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+    
+    .hero-carousel, .carousel-item {
+        height: 70vh;
+        min-height: 500px;
+    }
+    
+    .stats-section {
+        padding: 60px 0;
+        margin-top: -40px;
+    }
+    
+    .principal-section,
+    .departments-section,
+    .campus-life-section,
+    .highlights-section {
+        padding: 80px 0;
+    }
+    
+    .principal-photo {
+        width: 220px;
+        height: 280px;
+    }
+    
+    .cta-section h2 {
+        font-size: 2.2rem;
+    }
+    
+    .navbar-collapse {
+        background-color: var(--primary-dark);
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+}
+
+/* Small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {
+    .carousel-caption {
+        bottom: 20%;
+        padding: 20px;
+    }
+    
+    .carousel-caption h1 {
+        font-size: 2rem;
+    }
+    
+    .stats-section {
+        padding: 50px 0;
+        margin-top: -30px;
+    }
+    
+    .stat-item {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .stat-number {
+        font-size: 2.2rem;
+    }
+    
+    .stat-icon {
+        font-size: 2.2rem;
+    }
+    
+    .hero-carousel, .carousel-item {
+        height: 65vh;
+        min-height: 450px;
+    }
+    
+    .carousel-control-prev, .carousel-control-next {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .principal-section,
+    .departments-section,
+    .campus-life-section,
+    .highlights-section {
+        padding: 60px 0;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 40px;
+    }
+    
+    .principal-photo-container {
+        margin-bottom: 40px;
+    }
+    
+    .principal-photo {
+        width: 200px;
+        height: 250px;
+    }
+    
+    .principal-message {
+        padding: 25px;
+    }
+    
+    .cta-section {
+        padding: 60px 0;
+    }
+    
+    .cta-section h2 {
+        font-size: 1.8rem;
+    }
+    
+    .cta-btn, .cta-btn-outline {
+        padding: 12px 30px;
+        font-size: 1rem;
+        display: block;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    
+    .footer-section {
+        padding: 50px 0 25px;
+        text-align: center;
+    }
+    
+    .footer-links {
+        margin-bottom: 30px;
+    }
+    
+    .back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/* Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+    .carousel-caption {
+        bottom: 15%;
+        padding: 15px;
+    }
+    
+    .carousel-caption h1 {
+        font-size: 1.7rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+    
+    .explore-btn {
+        padding: 10px 25px;
+        font-size: 0.9rem;
+    }
+    
+    .carousel-control-prev, .carousel-control-next {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .carousel-control-prev {
+        left: 15px;
+    }
+    
+    .carousel-control-next {
+        right: 15px;
+    }
+    
+    .hero-carousel, .carousel-item {
+        height: 60vh;
+        min-height: 400px;
+    }
+    
+    .stats-section {
+        border-radius: 15px 15px 0 0;
+        padding: 40px 0;
+    }
+    
+    .stat-item {
+        margin-bottom: 15px;
+        padding: 15px;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .stat-label {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+        padding: 0 15px;
+    }
+    
+    .principal-section,
+    .departments-section,
+    .campus-life-section,
+    .highlights-section {
+        padding: 50px 0;
+    }
+    
+    .principal-photo {
+        width: 180px;
+        height: 220px;
+    }
+    
+    .principal-info {
+        padding: 12px;
+    }
+    
+    .principal-message {
+        padding: 20px;
+    }
+    
+    .message-content p {
+        font-size: 1rem;
+    }
+    
+    .dept-title {
+        font-size: 1.2rem;
+    }
+    
+    .highlight-title {
+        font-size: 1.2rem;
+    }
+    
+    .campus-life-card {
+        padding: 25px;
+    }
+    
+    .campus-icon {
+        width: 60px;
+        height: 60px;
+        line-height: 60px;
+        font-size: 2rem;
+    }
+    
+    .footer-section h5 {
+        font-size: 1.2rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+    
+    .navbar-brand img {
+        height: 35px;
+    }
+}
+
+/* Extra small devices (very small phones) */
+@media (max-width: 375px) {
+    .carousel-caption h1 {
+        font-size: 1.5rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.85rem;
+    }
+    
+    .stat-number {
+        font-size: 1.6rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .principal-photo {
+        width: 160px;
+        height: 200px;
+    }
+    
+    .cta-section h2 {
+        font-size: 1.6rem;
+    }
+    
+    .footer-section {
+        padding: 40px 0 20px;
+    }
+}
