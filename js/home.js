@@ -1,5 +1,6 @@
 // main.js - JavaScript for GCT Bhakkar Website
 
+(function() {
 // Animated statistics counter
 function animateCounter(elementId, finalValue, duration) {
     let element = document.getElementById(elementId);
@@ -271,3 +272,4 @@ window.addEventListener('resize', function() {
 window.addEventListener('beforeunload', function() {
     // Add cleanup if needed
 });
+})();
