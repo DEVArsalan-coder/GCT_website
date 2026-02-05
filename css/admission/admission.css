@@ -1,0 +1,1091 @@
+/* admissions.css - Styles for Admissions Page */
+
+/* Page Banner */
+.admissions-banner {
+    background: linear-gradient(rgba(0, 84, 97, 0.9), rgba(0, 183, 181, 0.8)), 
+                url('../../images/admissions/admission-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 140px 0 80px;
+    color: white;
+    margin-top: 76px;
+    text-align: center;
+    position: relative;
+}
+
+.deadline-badge {
+    display: inline-block;
+    background: rgba(255, 193, 7, 0.9);
+    color: #212529;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Process Section */
+.process-section {
+    background: white;
+}
+
+.process-timeline {
+    position: relative;
+    padding: 40px 0;
+}
+
+.process-timeline::before {
+    content: '';
+    position: absolute;
+    left: 60px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(to bottom, #005461, #00B7B5);
+    border-radius: 2px;
+}
+
+.process-step {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.step-number {
+    flex: 0 0 60px;
+    width: 60px;
+    height: 60px;
+    background: #005461;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-right: 30px;
+    z-index: 2;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.step-content {
+    flex: 1;
+    background: #F4F4F4;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.process-step:hover .step-content {
+    background: white;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    transform: translateX(10px);
+}
+
+.step-content h4 {
+    color: #005461;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.step-content p {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.step-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.step-content li {
+    padding: 5px 0;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.step-content li:before {
+    content: "→";
+    color: #00B7B5;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.step-icon {
+    margin-left: 30px;
+    font-size: 2rem;
+    color: #018790;
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+.process-step:hover .step-icon {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+/* Action Cards */
+.action-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border-top: 5px solid transparent;
+}
+
+.action-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.download-card {
+    border-top-color: #005461;
+}
+
+.apply-card {
+    border-top-color: #018790;
+}
+
+.query-card {
+    border-top-color: #00B7B5;
+}
+
+.action-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 25px;
+}
+
+.download-card .action-icon {
+    background: rgba(0, 84, 97, 0.1);
+    color: #005461;
+}
+
+.apply-card .action-icon {
+    background: rgba(1, 135, 144, 0.1);
+    color: #018790;
+}
+
+.query-card .action-icon {
+    background: rgba(0, 183, 181, 0.1);
+    color: #00B7B5;
+}
+
+.action-card h4 {
+    color: #005461;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.action-card p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.action-btn {
+    background: #005461;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.download-card .action-btn {
+    background: #005461;
+}
+
+.apply-card .action-btn {
+    background: #018790;
+}
+
+.query-card .action-btn {
+    background: #00B7B5;
+}
+
+.action-btn:hover {
+    background: #004050;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Eligibility Section */
+.eligibility-section {
+    background: #F4F4F4;
+}
+
+.eligibility-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.eligibility-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.ug-card {
+    border-left: 5px solid #005461;
+}
+
+.dae-card {
+    border-left: 5px solid #018790;
+}
+
+.eligibility-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #F0F0F0;
+}
+
+.eligibility-header h3 {
+    color: #005461;
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.eligibility-header i {
+    color: #00B7B5;
+}
+
+.program-type {
+    background: #E8F4F4;
+    color: #018790;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.eligibility-content h5 {
+    color: #005461;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.eligibility-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+
+.eligibility-content li {
+    padding: 8px 0;
+    border-bottom: 1px solid #F0F0F0;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.eligibility-content li:last-child {
+    border-bottom: none;
+}
+
+.eligibility-content li strong {
+    color: #005461;
+    min-width: 150px;
+    display: inline-block;
+}
+
+.documents-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.doc-badge {
+    background: #F4F4F4;
+    color: #666;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border: 1px solid #E0E0E0;
+}
+
+.program-summary {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.program-summary h5 {
+    color: #005461;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.program-summary p {
+    color: #666;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.program-summary strong {
+    color: #005461;
+    min-width: 120px;
+    display: inline-block;
+}
+
+/* Fee Section */
+.fee-section {
+    background: white;
+}
+
+.fee-table-container {
+    background: #F4F4F4;
+    padding: 30px;
+    border-radius: 15px;
+    overflow-x: auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.fee-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.fee-table th {
+    background: #005461;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+    border: none;
+}
+
+.fee-table td {
+    padding: 15px;
+    border: 1px solid #E0E0E0;
+    text-align: center;
+    color: #555;
+}
+
+.fee-table tr:nth-child(even) {
+    background: #F9F9F9;
+}
+
+.fee-table tr:hover {
+    background: #E8F4F4;
+}
+
+.fee-table strong {
+    color: #005461;
+    font-size: 1.1rem;
+}
+
+.payment-methods {
+    background: #F4F4F4;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.payment-method {
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.payment-method:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.payment-method i {
+    font-size: 2.5rem;
+    color: #00B7B5;
+    margin-bottom: 15px;
+}
+
+.payment-method h6 {
+    color: #005461;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.payment-method p {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.scholarship-box {
+    background: linear-gradient(135deg, #005461, #018790);
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.scholarship-box h4 {
+    color: white;
+    font-size: 1.5rem;
+}
+
+.scholarship-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    height: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.scholarship-item h5 {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.scholarship-item p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Application Form Section */
+.application-section {
+    background: #F4F4F4;
+}
+
+.application-form-container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.form-section {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #F0F0F0;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.form-section-title {
+    color: #005461;
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #00B7B5;
+}
+
+.form-section-title i {
+    color: #00B7B5;
+}
+
+.form-label {
+    color: #005461;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.form-control, .form-select {
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    padding: 12px 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #00B7B5;
+    box-shadow: 0 0 0 0.2rem rgba(0, 183, 181, 0.25);
+}
+
+.form-check-input:checked {
+    background-color: #00B7B5;
+    border-color: #00B7B5;
+}
+
+.form-check-label {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #005461, #018790);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #004050, #005461);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.reset-btn {
+    background: transparent;
+    color: #005461;
+    border: 2px solid #005461;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+    background: #005461;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Important Dates Section */
+.dates-section {
+    background: white;
+}
+
+.timeline-dates {
+    position: relative;
+    padding: 40px 0;
+}
+
+.timeline-dates::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(to bottom, #005461, #00B7B5);
+    border-radius: 2px;
+}
+
+.date-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.date-item:nth-child(odd) {
+    justify-content: flex-end;
+    padding-right: calc(50% + 40px);
+}
+
+.date-item:nth-child(even) {
+    justify-content: flex-start;
+    padding-left: calc(50% + 40px);
+}
+
+.date-content {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 400px;
+    border-left: 5px solid #005461;
+    transition: all 0.3s ease;
+}
+
+.date-item:nth-child(even) .date-content {
+    border-left: none;
+    border-right: 5px solid #018790;
+}
+
+.date-item:hover .date-content {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.date-content h5 {
+    color: #005461;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.date-text {
+    color: #018790;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-badge.open {
+    background: rgba(76, 175, 80, 0.1);
+    color: #4CAF50;
+}
+
+.status-badge.upcoming {
+    background: rgba(255, 152, 0, 0.1);
+    color: #FF9800;
+}
+
+.status-badge.closed {
+    background: rgba(244, 67, 54, 0.1);
+    color: #F44336;
+}
+
+/* Helpdesk Section */
+.helpdesk-section {
+    background: #F4F4F4;
+}
+
+.contact-info-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border-top: 5px solid #005461;
+}
+
+.contact-info-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.contact-icon {
+    font-size: 3rem;
+    color: #00B7B5;
+    margin-bottom: 20px;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    background: rgba(0, 183, 181, 0.1);
+    margin: 0 auto 25px;
+}
+
+.contact-info-card h4 {
+    color: #005461;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.contact-detail {
+    color: #018790;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.contact-hours {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.contact-btn {
+    background: #005461;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    background: #018790;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* FAQ Section */
+.faq-section {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.faq-section h4 {
+    color: #005461;
+    font-size: 1.5rem;
+}
+
+.accordion-button {
+    background: #F4F4F4;
+    color: #005461;
+    font-weight: 500;
+    font-size: 1.05rem;
+    border: none;
+    box-shadow: none;
+    padding: 20px;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #E8F4F4;
+    color: #005461;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    border-color: #00B7B5;
+    box-shadow: 0 0 0 0.2rem rgba(0, 183, 181, 0.25);
+}
+
+.accordion-body {
+    padding: 20px;
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    background: white;
+}
+
+.accordion-item {
+    border: 2px solid #F0F0F0;
+    margin-bottom: 15px;
+    border-radius: 10px !important;
+    overflow: hidden;
+}
+
+.accordion-item:last-child {
+    margin-bottom: 0;
+}
+
+/* CTA Section */
+.admission-cta-section {
+    background: linear-gradient(135deg, #005461, #018790);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.admission-cta-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.admission-cta-section p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    opacity: 0.9;
+}
+
+.cta-btn {
+    background: #00B7B5;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+    background: white;
+    color: #005461;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.cta-btn-outline {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.cta-btn-outline:hover {
+    background: white;
+    color: #005461;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Styles */
+@media (max-width: 991.98px) {
+    .admissions-banner {
+        padding: 120px 0 60px;
+    }
+    
+    .process-timeline::before {
+        left: 30px;
+    }
+    
+    .step-number {
+        margin-right: 20px;
+    }
+    
+    .timeline-dates::before {
+        left: 30px;
+    }
+    
+    .date-item {
+        justify-content: flex-start !important;
+        padding-left: 60px !important;
+        padding-right: 0 !important;
+    }
+    
+    .date-item:nth-child(even) .date-content {
+        border-left: 5px solid #018790;
+        border-right: none;
+    }
+    
+    .payment-method {
+        margin-bottom: 20px;
+    }
+    
+    .application-form-container {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .admissions-banner {
+        padding: 100px 0 50px;
+        margin-top: 70px;
+    }
+    
+    .process-step {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .step-number {
+        margin-bottom: 20px;
+    }
+    
+    .step-content {
+        width: 100%;
+    }
+    
+    .step-icon {
+        display: none;
+    }
+    
+    .eligibility-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .documents-list {
+        justify-content: center;
+    }
+    
+    .fee-table-container {
+        padding: 20px;
+    }
+    
+    .admission-cta-section h2 {
+        font-size: 2rem;
+    }
+    
+    .cta-btn,
+    .cta-btn-outline {
+        display: block;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .admissions-banner {
+        padding: 80px 0 40px;
+    }
+    
+    .banner-title {
+        font-size: 2.2rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .step-content {
+        padding: 20px;
+    }
+    
+    .action-card,
+    .eligibility-card,
+    .contact-info-card {
+        padding: 25px 20px;
+    }
+    
+    .form-section-title {
+        font-size: 1.2rem;
+    }
+    
+    .submit-btn,
+    .reset-btn {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+    
+    .faq-section {
+        padding: 25px 20px;
+    }
+    
+    .accordion-button {
+        padding: 15px;
+        font-size: 1rem;
+    }
+}
+
+/* Form Validation Styles */
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border-color: #dc3545;
+}
+
+.form-control.is-valid,
+.form-select.is-valid {
+    border-color: #198754;
+}
+
+.invalid-feedback {
+    color: #dc3545;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+.valid-feedback {
+    color: #198754;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+/* File Upload Custom Styles */
+.form-control[type="file"] {
+    padding: 10px;
+}
+
+.form-control[type="file"]::file-selector-button {
+    background: #005461;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-control[type="file"]::file-selector-button:hover {
+    background: #018790;
+}
+
+/* Animation for form sections */
+.form-section {
+    animation: fadeInUp 0.5s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading State */
+.btn-loading {
+    position: relative;
+    color: transparent !important;
+}
+
+.btn-loading::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 50%;
+    left: 50%;
+    margin-top: -10px;
+    margin-left: -10px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Success Message */
+.success-message {
+    background: #d4edda;
+    color: #155724;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #28a745;
+    margin-top: 20px;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

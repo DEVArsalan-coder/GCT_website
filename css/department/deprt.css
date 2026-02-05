@@ -1,0 +1,882 @@
+/* departments.css - Styles for Departments Page */
+
+/* Page Banner */
+.departments-banner {
+    background: linear-gradient(rgba(0, 84, 97, 0.9), rgba(0, 183, 181, 0.8)), 
+                url('../../images/departments/department-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 140px 0 80px;
+    color: white;
+    margin-top: 76px;
+    text-align: center;
+}
+
+/* Section Padding */
+.section-padding {
+    padding: 100px 0;
+}
+
+/* Quick Navigation Section */
+.nav-card {
+    display: block;
+    background: white;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.nav-card:hover {
+    transform: translateY(-10px);
+    text-decoration: none;
+    color: inherit;
+}
+
+.engineering-card {
+    border-top: 5px solid #005461;
+}
+
+.engineering-card:hover {
+    background: linear-gradient(135deg, #005461, #018790);
+    color: white;
+}
+
+.dae-card {
+    border-top: 5px solid #018790;
+}
+
+.dae-card:hover {
+    background: linear-gradient(135deg, #018790, #00B7B5);
+    color: white;
+}
+
+.courses-card {
+    border-top: 5px solid #00B7B5;
+}
+
+.courses-card:hover {
+    background: linear-gradient(135deg, #00B7B5, #005461);
+    color: white;
+}
+
+.nav-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: inherit;
+}
+
+.engineering-card .nav-icon {
+    color: #005461;
+}
+
+.dae-card .nav-icon {
+    color: #018790;
+}
+
+.courses-card .nav-icon {
+    color: #00B7B5;
+}
+
+.nav-card:hover .nav-icon {
+    color: white;
+}
+
+.nav-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: inherit;
+}
+
+.nav-card p {
+    color: inherit;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.nav-card .badge {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Engineering Department Cards */
+.dept-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    border-top: 5px solid #005461;
+}
+
+.dept-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.dept-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.dept-icon {
+    font-size: 2.5rem;
+    color: #005461;
+}
+
+.dept-badge {
+    background: #005461;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.dept-name {
+    color: #005461;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.dept-description {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.dept-details {
+    background: #F4F4F4;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.dept-details p {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.dept-details i {
+    color: #018790;
+    width: 20px;
+    margin-right: 10px;
+}
+
+.specializations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.spec-badge {
+    background: #E8F4F4;
+    color: #018790;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.dept-btn {
+    background: #005461;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.dept-btn:hover {
+    background: #018790;
+    transform: translateY(-2px);
+    color: white;
+}
+
+/* DAE Section */
+.dae-section {
+    background: #F4F4F4;
+}
+
+.dae-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    border-top: 5px solid #018790;
+}
+
+.dae-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.dae-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #F4F4F4;
+}
+
+.dae-name {
+    color: #005461;
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.dae-code {
+    background: #018790;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.dae-details p {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.dae-details i {
+    color: #00B7B5;
+    width: 20px;
+    margin-right: 10px;
+}
+
+.dae-skills {
+    margin: 20px 0;
+    padding: 15px;
+    background: #F9F9F9;
+    border-radius: 10px;
+}
+
+.dae-skills h5 {
+    color: #005461;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.dae-skills ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dae-skills li {
+    padding: 5px 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.dae-skills li:before {
+    content: "✓";
+    color: #00B7B5;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.career-opportunities {
+    margin-bottom: 20px;
+}
+
+.career-opportunities h5 {
+    color: #005461;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.career-badge {
+    background: #E8F4F4;
+    color: #018790;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    display: inline-block;
+}
+
+.dae-btn {
+    background: #018790;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.dae-btn:hover {
+    background: #005461;
+    transform: translateY(-2px);
+    color: white;
+}
+
+.dae-benefits {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.benefit-item {
+    padding: 20px;
+}
+
+.benefit-item i {
+    font-size: 2.5rem;
+    color: #00B7B5;
+    margin-bottom: 15px;
+}
+
+.benefit-item h5 {
+    color: #005461;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.benefit-item p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Short Courses Section */
+.courses-section {
+    background: white;
+}
+
+.courses-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    background: #F4F4F4;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 500;
+    color: #666;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #005461;
+    color: white;
+}
+
+.course-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    border: 2px solid transparent;
+    position: relative;
+}
+
+.course-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    border-color: #00B7B5;
+}
+
+.course-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.course-badge[data-category="it"] {
+    background: #E8F4F4;
+    color: #018790;
+}
+
+.course-badge[data-category="technical"] {
+    background: #FFF3E0;
+    color: #FF9800;
+}
+
+.course-badge[data-category="language"] {
+    background: #F3E5F5;
+    color: #9C27B0;
+}
+
+.course-badge[data-category="business"] {
+    background: #E8F5E9;
+    color: #4CAF50;
+}
+
+.course-title {
+    color: #005461;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    padding-right: 60px;
+}
+
+.course-description {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.course-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.course-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.course-meta i {
+    color: #00B7B5;
+}
+
+.course-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.skill-tag {
+    background: #F4F4F4;
+    color: #555;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+}
+
+.course-btn {
+    background: #00B7B5;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.course-btn:hover {
+    background: #018790;
+    transform: translateY(-2px);
+    color: white;
+}
+
+.load-more-btn {
+    background: transparent;
+    color: #005461;
+    border: 2px solid #005461;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.load-more-btn:hover {
+    background: #005461;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Comparison Section */
+.comparison-section {
+    background: #F4F4F4;
+}
+
+.comparison-selector {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.compare-select {
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 1rem;
+}
+
+.compare-select:focus {
+    border-color: #00B7B5;
+    box-shadow: 0 0 0 0.2rem rgba(0, 183, 181, 0.25);
+}
+
+.vs-text {
+    display: inline-block;
+    background: #005461;
+    color: white;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.compare-btn {
+    background: linear-gradient(135deg, #005461, #018790);
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.compare-btn:hover {
+    background: linear-gradient(135deg, #018790, #00B7B5);
+    transform: translateY(-3px);
+    color: white;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-table-container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.comparison-table th {
+    background: #005461;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.comparison-table td {
+    padding: 15px;
+    border: 1px solid #E0E0E0;
+    text-align: center;
+}
+
+.comparison-table tr:nth-child(even) {
+    background: #F9F9F9;
+}
+
+.comparison-table tr:hover {
+    background: #E8F4F4;
+}
+
+.recommender-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.recommender-form .form-label {
+    color: #005461;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.interest-checkboxes {
+    background: #F4F4F4;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.form-check-label {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.recommend-btn {
+    background: linear-gradient(135deg, #00B7B5, #018790);
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.recommend-btn:hover {
+    background: linear-gradient(135deg, #018790, #005461);
+    transform: translateY(-3px);
+    color: white;
+}
+
+#recommendationResult {
+    padding: 20px;
+    background: #E8F4F4;
+    border-radius: 10px;
+    border-left: 5px solid #00B7B5;
+}
+
+/* Contacts Section */
+.contacts-section {
+    background: white;
+}
+
+.contact-card {
+    background: #F4F4F4;
+    padding: 30px;
+    border-radius: 15px;
+    height: 100%;
+    border-left: 5px solid #005461;
+}
+
+.contact-card h4 {
+    color: #005461;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.contact-card h4 i {
+    color: #00B7B5;
+    margin-right: 10px;
+}
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #E0E0E0;
+    color: #555;
+}
+
+.contact-list li:last-child {
+    border-bottom: none;
+}
+
+.contact-list i {
+    color: #018790;
+    width: 20px;
+    margin-right: 10px;
+}
+
+.contact-main-btn {
+    background: #005461;
+    color: white;
+    border: none;
+    padding: 15px 50px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-main-btn:hover {
+    background: #018790;
+    transform: translateY(-3px);
+    color: white;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* CTA Section */
+.dept-cta-section {
+    background: linear-gradient(135deg, #005461, #018790);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.dept-cta-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.dept-cta-section p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    opacity: 0.9;
+}
+
+.cta-btn {
+    background: #00B7B5;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+    background: white;
+    color: #005461;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.cta-btn-outline {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.cta-btn-outline:hover {
+    background: white;
+    color: #005461;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Styles */
+@media (max-width: 991.98px) {
+    .section-padding {
+        padding: 80px 0;
+    }
+    
+    .departments-banner {
+        padding: 120px 0 60px;
+    }
+    
+    .nav-card {
+        padding: 30px 20px;
+    }
+    
+    .dept-card,
+    .dae-card,
+    .course-card {
+        padding: 25px 20px;
+    }
+    
+    .comparison-selector {
+        padding: 25px 20px;
+    }
+    
+    .recommender-box {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .departments-banner {
+        padding: 100px 0 50px;
+        margin-top: 70px;
+    }
+    
+    .section-padding {
+        padding: 60px 0;
+    }
+    
+    .courses-filter {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .filter-btn {
+        width: 100%;
+        max-width: 300px;
+        margin-bottom: 10px;
+    }
+    
+    .comparison-selector .row > div {
+        margin-bottom: 15px;
+    }
+    
+    .vs-text {
+        margin: 15px 0;
+    }
+    
+    .comparison-table {
+        font-size: 0.9rem;
+    }
+    
+    .dept-cta-section {
+        padding: 60px 0;
+    }
+    
+    .dept-cta-section h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .departments-banner {
+        padding: 80px 0 40px;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .nav-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .dept-name,
+    .dae-name {
+        font-size: 1.2rem;
+    }
+    
+    .course-title {
+        font-size: 1.1rem;
+    }
+    
+    .cta-btn,
+    .cta-btn-outline {
+        display: block;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    
+    .comparison-table {
+        font-size: 0.85rem;
+    }
+}

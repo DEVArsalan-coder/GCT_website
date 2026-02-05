@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCT Bhakkar - Government College of Technology</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    <link rel="stylesheet" href="/css/about/about.css">
+    
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://img.icons8.com/color/48/000000/university-campus.png" alt="GCT Logo" class="me-2"
+                    style="height: 40px;">
+                GCT Bhakkar
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/deprt.html">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/campus.html">Campus Life</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/admission.html">Admissions</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section class="hero-section" id="home">
+        <div id="heroCarousel" class="carousel slide hero-carousel" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <img src=images/college-side-view.jpg class="carousel-image" alt="GCT Campus View">
+                    <div class="carousel-caption">
+                        <h1><span>Government</span> College of <span>Technology</span>, Bhakkar</h1>
+                        <p>Excellence in technical education since 2005. Committed to producing skilled professionals
+                            for Pakistan's technological advancement.</p>
+                        <a href="#about" class="btn btn-lg explore-btn">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <img src=images/college-back-view.jpg class="carousel-image" alt="GCT Laboratories">
+                    <div class="carousel-caption">
+                        <h1><span>State</span>-of-the-Art <span>Facilities</span></h1>
+                        <p>Modern laboratories, advanced computer facilities, and comprehensive library resources for
+                            innovative learning and research.</p>
+                        <a href="#facilities" class="btn btn-lg explore-btn">View Facilities</a>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <img src=images/college-back.jpg class="carousel-image" alt="GCT Student Activities">
+                    <div class="carousel-caption">
+                        <h1>Vibrant <span>Campus Life</span></h1>
+                        <p>Join a dynamic community of learners, innovators, and future leaders. Enrich your college
+                            experience with diverse activities.</p>
+                        <a href="#campus-life" class="btn btn-lg explore-btn">Student Life</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row text-center g-3">
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-user-graduate"></i></div>
+                        <div class="stat-number" id="studentsCount">0</div>
+                        <div class="stat-label">Enrolled Students</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <div class="stat-number" id="facultyCount">0</div>
+                        <div class="stat-label">Faculty Members</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-building"></i></div>
+                        <div class="stat-number" id="departmentsCount">0</div>
+                        <div class="stat-label">Departments</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="stat-number" id="alumniCount">0</div>
+                        <div class="stat-label">Successful Students</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principal's Message Section -->
+    <section class="principal-section" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                    <div class="principal-photo-container">
+                        <img src=images/principal.jpg alt="Principal Javed Ali Bhidwal" class="principal-photo">
+                        <div class="principal-info">
+                            <h4 class="mb-0">Prof.Javed Ali Bhidwal</h4>
+                            <p class="text-muted">Principal, GCT Bhakkar</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="principal-message">
+                        <h2 class="section-title">Principal's Message</h2>
+                        <div class="message-content">
+                            <p class="lead">Welcome to Government College of Technology, Bhakkar - a premier institution
+                                dedicated to excellence in technical education.</p>
+                            <p>Since our establishment in 2005, GCT Bhakkar has been committed to providing quality
+                                education that combines theoretical knowledge with practical skills. Our mission is to
+                                produce competent engineers and technologists who can contribute significantly to
+                                Pakistan's industrial and technological development.</p>
+
+                            <p>I invite you to explore our campus, meet our faculty, and discover the opportunities that
+                                await you at GCT Bhakkar. Together, let's build a brighter future for Pakistan through
+                                quality technical education.</p>
+                            <div class="signature">
+                                <p class="mb-0">Sincerely,</p>
+                                <h5 class="mt-0">Prof.Javed Ali Bhidwal</h5>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Grid Section -->
+    <section class="departments-section" id="departments">
+        <div class="container">
+            <h2 class="section-title">Our Departments</h2>
+            <p class="section-subtitle">Offering comprehensive engineering and technology programs</p>
+            <div class="row g-4">
+                <!-- Department Cards (6 departments as before) -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="department-card">
+                        <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80"
+                            class="dept-img" alt="Computer Science">
+                        <div class="dept-content">
+                            <h4 class="dept-title">Computer Infomation Technology</h4>
+                            <p class="dept-description">BS and MS programs with specializations in AI, Data Science, and
+                                Software Engineering.</p>
+                            <a href="#" class="btn btn-sm dept-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="department-card">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+                            class="dept-img" alt="Electrical Engineering">
+                        <div class="dept-content">
+                            <h4 class="dept-title">Electrical Technology</h4>
+                            <p class="dept-description">Focus on power systems, electronics, and telecommunications.</p>
+                            <a href="#" class="btn btn-sm dept-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="department-card">
+                        <img src=images/mechanical.jpg class="dept-img" alt="Mechanical Engineering">
+                        <div class="dept-content">
+                            <h4 class="dept-title">Mechanical Technology</h4>
+                            <p class="dept-description">Advanced labs and industry partnerships.</p>
+                            <a href="#" class="btn btn-sm dept-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add 3 more departments here -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="department-card">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+                            class="dept-img" alt="Civil Engineering">
+                        <div class="dept-content">
+                            <h4 class="dept-title">Civil Technology</h4>
+                            <p class="dept-description">Structural design and environmental engineering.</p>
+                            <a href="#" class="btn btn-sm dept-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="department-card">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+                            class="dept-img" alt="Chemical Engineering">
+                        <div class="dept-content">
+                            <h4 class="dept-title">Electronic Technology</h4>
+                            <p class="dept-description">Process design and environmental sustainability.</p>
+                            <a href="#" class="btn btn-sm dept-btn">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose GCT Bhakkar?</h2>
+            <p class="section-subtitle">Building careers and shaping futures through excellence in technical education
+            </p>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <div class="feature-img-container">
+                            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="Expert Faculty" class="feature-img">
+                        </div>
+                        <h4 class="feature-title">Expert Faculty</h4>
+                        <p class="feature-text">Learn from highly qualified and experienced professionals dedicated to
+                            your academic success.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <div class="feature-img-container">
+                            <img src="https://images.unsplash.com/photo-1571260899304-425eee0461f0?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="Modern Labs" class="feature-img">
+                        </div>
+                        <h4 class="feature-title">Modern Labs</h4>
+                        <p class="feature-text">Gain hands-on experience in our state-of-the-art laboratories equipped
+                            with the latest technology.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <div class="feature-img-container">
+                            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="Industry Links" class="feature-img">
+                        </div>
+                        <h4 class="feature-title">Industry Links</h4>
+                        <p class="feature-text">Benefit from our strong industry connections for valuable internships
+                            and job placement opportunities.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <div class="feature-img-container">
+                            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                                alt="Affordable Quality" class="feature-img">
+                        </div>
+                        <h4 class="feature-title">Affordable Quality</h4>
+                        <p class="feature-text">Access premium technical education at government-subsidized rates,
+                            making success accessible to all.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus Life Section -->
+    <section class="campus-life-section" id="campus-life">
+        <div class="container">
+            <h2 class="section-title">Campus Life</h2>
+            <p class="section-subtitle">Experience vibrant student life beyond the classroom</p>
+
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="campus-intro">
+                        <p>At GCT Bhakkar, we believe that education extends beyond the classroom. Our campus offers a
+                            dynamic environment where students can grow personally and professionally through various
+                            clubs, sports, and cultural activities.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- Clubs & Societies -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="campus-life-card">
+                        <div class="campus-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Clubs & Societies</h4>
+                        <p>Join technical clubs, literary societies, and cultural groups to enhance your skills and
+                            network with like-minded peers.</p>
+                        <ul class="club-list">
+                            <li><i class="fas fa-robot"></i> Robotics Club</li>
+                            <li><i class="fas fa-code"></i> Programming Society</li>
+                            <li><i class="fas fa-paint-brush"></i> Arts & Crafts Club</li>
+                            <li><i class="fas fa-music"></i> Music & Drama Society</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Sports & Recreation -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="campus-life-card">
+                        <div class="campus-icon">
+                            <i class="fas fa-futbol"></i>
+                        </div>
+                        <h4>Sports & Recreation</h4>
+                        <p>Stay active and competitive with our modern sports facilities and inter-collegiate sports
+                            teams.</p>
+                        <ul class="club-list">
+                            <li><i class="fas fa-basketball-ball"></i> Basketball Court</li>
+                            <li><i class="fas fa-swimmer"></i> Swimming Pool</li>
+                            <li><i class="fas fa-running"></i> Athletics Track</li>
+                            <li><i class="fas fa-table-tennis"></i> Indoor Games</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Events & Competitions -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="campus-life-card">
+                        <div class="campus-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h4>Events & Competitions</h4>
+                        <p>Participate in annual festivals, technical competitions, and cultural events throughout the
+                            year.</p>
+                        <ul class="club-list">
+                            <li><i class="fas fa-trophy"></i> Annual Tech Fest</li>
+                            <li><i class="fas fa-graduation-cap"></i> Career Fairs</li>
+                            <li><i class="fas fa-microphone"></i> Speaker Series</li>
+                            <li><i class="fas fa-star"></i> Cultural Nights</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Campus Life Gallery -->
+
+        </div>
+    </section>
+
+    <!-- Campus Highlights Section -->
+    <section class="highlights-section" id="facilities">
+        <div class="container">
+            <h2 class="section-title">Campus Highlights</h2>
+            <p class="section-subtitle">World-class facilities for academic excellence</p>
+            <div class="row">
+                <!-- Highlights (3 items as before) -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="highlight-card">
+                        <img src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            class="highlight-img" alt="Central Library">
+                        <div class="highlight-content">
+                            <h4 class="highlight-title">Central Library</h4>
+                            <p>50,000+ books, journals, and digital resources with 24/7 online access.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="highlight-card">
+                        <img src=images/computer.png class="highlight-img" alt="Research Labs">
+                        <div class="highlight-content">
+                            <h4 class="highlight-title">Research Labs</h4>
+                            <p>State-of-the-art laboratories for innovative research across engineering disciplines.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="highlight-card">
+                        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            class="highlight-img" alt="Sports Complex">
+                        <div class="highlight-content">
+                            <h4 class="highlight-title">Sports Complex</h4>
+                            <p>Modern sports facilities including gymnasium, swimming pool, and games arena.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="mb-4">Ready to Start Your Journey at GCT Bhakkar?</h2>
+                    <p class="mb-4">Join our community of innovators and future leaders. Apply now for the upcoming
+                        academic session.</p>
+                    <a href="#admissions" class="btn btn-lg cta-btn me-3">Apply Now</a>
+                    <a href="#contact" class="btn btn-lg cta-btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="mb-3">
+                        <img src="https://img.icons8.com/color/48/000000/university-campus.png" alt="GCT Logo"
+                            class="me-2" style="height: 40px;">
+                        GCT Bhakkar
+                    </h5>
+                    <p>Government College of Technology, Bhakkar</p>
+                    <p>Excellence in Technical Education Since 2005</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> DHQ road, Bhakkar, Punjab, Pakistan</p>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="/html/home.html"><i class="fas fa-chevron-right me-2"></i>Home</a></li>
+                        <li><a href="/html/about.html"><i class="fas fa-chevron-right me-2"></i>About Us</a></li>
+                        <li><a href="#department.html"><i class="fas fa-chevron-right me-2"></i>Departments</a></li>
+                        <li><a href="#admissions"><i class="fas fa-chevron-right me-2"></i>Admissions</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right me-2"></i>Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="mb-3">Contact Information</h5>
+                    <p><i class="fas fa-phone me-2"></i> +92-48-1234567</p>
+                    <p><i class="fas fa-envelope me-2"></i> gct786bhakkar@gmail.com</p>
+                    <p><i class="fas fa-clock me-2"></i> Mon-Fri: 8:00 AM - 4:00 PM</p>
+                    <div class="social-icons mt-4">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 footer-divider">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; <span id="currentYear"></span> Government College of Technology, Bhakkar. All
+                        Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Designed with <i class="fas fa-heart text-danger"></i> for GCT Bhakkar</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap & JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="/js/home.js"></script>
+    <script src="/js/about.js"></script>
+</body>
+
+</html>

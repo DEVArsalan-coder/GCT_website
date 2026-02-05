@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - GCT Bhakkar</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <!-- Leaflet CSS for Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/contact/contact.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">
+                <img src="https://img.icons8.com/color/48/000000/university-campus.png" alt="GCT Logo" class="me-2" style="height: 40px;">
+                GCT Bhakkar
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/html/home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/deprt.html">Departments</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/campus.html">Campus</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/html/admission.html">Admissions</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/html/contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Banner -->
+    <section class="page-banner contact-banner">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto text-center">
+                    <h1 class="banner-title">Contact GCT Bhakkar</h1>
+                    <p class="banner-subtitle">Get in Touch with Our Team</p>
+                    <div class="contact-badges">
+                        <span class="contact-badge"><i class="fas fa-phone me-2"></i> +92-48-1234567</span>
+                        <span class="contact-badge"><i class="fas fa-envelope me-2"></i> info@gctbhakkar.edu.pk</span>
+                        <span class="contact-badge"><i class="fas fa-clock me-2"></i> Mon-Fri: 8:00 AM - 4:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 1: CONTACT INFO -->
+    <section class="contact-info-section section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-10 mx-auto text-center">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-intro">Multiple ways to connect with GCT Bhakkar administration and departments</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- Main Office -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="contact-card main-office">
+                        <div class="contact-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <h4>Main Office</h4>
+                        <div class="contact-details">
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Address:</strong><br>
+                            Government College of Technology<br>
+                            Darya Khan Road, Bhakkar<br>
+                            Punjab, Pakistan</p>
+                            
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong><br>
+                            +92-48-1234567 (General)<br>
+                            +92-48-1234568 (Fax)</p>
+                            
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong><br>
+                            info@gctbhakkar.edu.pk<br>
+                            principal@gctbhakkar.edu.pk</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Admissions Office -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="contact-card admissions-office">
+                        <div class="contact-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>Admissions Office</h4>
+                        <div class="contact-details">
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong><br>
+                            Academic Block, Ground Floor<br>
+                            Room No. G-101</p>
+                            
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong><br>
+                            +92-48-1234569<br>
+                            +92-48-1234570</p>
+                            
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong><br>
+                            admissions@gctbhakkar.edu.pk<br>
+                            registrar@gctbhakkar.edu.pk</p>
+                            
+                            <p><i class="fas fa-clock"></i> <strong>Office Hours:</strong><br>
+                            Mon-Fri: 8:00 AM - 3:00 PM<br>
+                            Sat: 9:00 AM - 1:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Affairs -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="contact-card student-office">
+                        <div class="contact-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Student Affairs</h4>
+                        <div class="contact-details">
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong><br>
+                            Student Center, 1st Floor<br>
+                            Room No. SC-105</p>
+                            
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong><br>
+                            +92-48-1234571<br>
+                            +92-48-1234572</p>
+                            
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong><br>
+                            studentaffairs@gctbhakkar.edu.pk<br>
+                            counselor@gctbhakkar.edu.pk</p>
+                            
+                            <p><i class="fas fa-clock"></i> <strong>Services:</strong><br>
+                            Counseling & Guidance<br>
+                            Student Activities<br>
+                            Hostel Management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Contacts -->
+            <div class="row mt-4">
+                <div class="col-12">
+                    <div class="emergency-contacts">
+                        <h4 class="text-center mb-4"><i class="fas fa-exclamation-triangle text-warning me-2"></i>Emergency Contacts</h4>
+                        <div class="row">
+                            <div class="col-md-3 col-6 text-center mb-3">
+                                <div class="emergency-item">
+                                    <i class="fas fa-ambulance"></i>
+                                    <h6>Medical Emergency</h6>
+                                    <p>+92-48-1234599</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-6 text-center mb-3">
+                                <div class="emergency-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <h6>Campus Security</h6>
+                                    <p>+92-48-1234600</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-6 text-center mb-3">
+                                <div class="emergency-item">
+                                    <i class="fas fa-fire-extinguisher"></i>
+                                    <h6>Fire & Safety</h6>
+                                    <p>+92-48-1234601</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-6 text-center mb-3">
+                                <div class="emergency-item">
+                                    <i class="fas fa-headset"></i>
+                                    <h6>24/7 Helpline</h6>
+                                    <p>+92-48-1234602</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: CONTACT FORM -->
+    <section class="contact-form-section section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="form-container">
+                        <h2 class="text-center mb-4">Send Us a Message</h2>
+                        <p class="text-center mb-5">Fill out the form below and we'll get back to you as soon as possible</p>
+                        
+                        <form id="contactForm" novalidate>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label">Full Name *</label>
+                                        <input type="text" class="form-control" id="name" required>
+                                        <div class="invalid-feedback">Please enter your name</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                        <div class="invalid-feedback">Please enter a valid email</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <div class="form-group">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control" id="phone">
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <div class="form-group">
+                                        <label for="subject" class="form-label">Subject *</label>
+                                        <select class="form-select" id="subject" required>
+                                            <option value="">Select a subject</option>
+                                            <option value="admission">Admission Inquiry</option>
+                                            <option value="academic">Academic Information</option>
+                                            <option value="fee">Fee Structure</option>
+                                            <option value="hostel">Hostel Accommodation</option>
+                                            <option value="career">Career Counseling</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                        <div class="invalid-feedback">Please select a subject</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Your Message *</label>
+                                    <textarea class="form-control" id="message" rows="6" required></textarea>
+                                    <div class="invalid-feedback">Please enter your message</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Department Selection -->
+                            <div class="mb-4">
+                                <label class="form-label">Preferred Department (Optional)</label>
+                                <div class="department-checkboxes">
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="dept-cs" value="Computer Science">
+                                        <label class="form-check-label" for="dept-cs">Computer Science</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="dept-ee" value="Electrical Engineering">
+                                        <label class="form-check-label" for="dept-ee">Electrical Engineering</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="dept-me" value="Mechanical Engineering">
+                                        <label class="form-check-label" for="dept-me">Mechanical Engineering</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="dept-admissions" value="Admissions Office">
+                                        <label class="form-check-label" for="dept-admissions">Admissions</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="dept-general" value="General Office" checked>
+                                        <label class="form-check-label" for="dept-general">General Office</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- File Attachment -->
+                            <div class="mb-4">
+                                <label for="attachment" class="form-label">Attach File (Optional)</label>
+                                <input type="file" class="form-control" id="attachment" accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+                                <small class="text-muted">Max file size: 5MB. Supported formats: PDF, DOC, JPG, PNG</small>
+                            </div>
+                            
+                            <!-- Newsletter -->
+                            <div class="mb-4 form-check">
+                                <input type="checkbox" class="form-check-input" id="newsletter">
+                                <label class="form-check-label" for="newsletter">
+                                    Subscribe to our newsletter for updates on admissions, events, and news
+                                </label>
+                            </div>
+                            
+                            <!-- Terms -->
+                            <div class="mb-4 form-check">
+                                <input type="checkbox" class="form-check-input" id="terms" required>
+                                <label class="form-check-label" for="terms">
+                                    I agree to the terms and conditions and privacy policy
+                                </label>
+                                <div class="invalid-feedback">You must agree to the terms</div>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="submit" class="btn submit-btn">
+                                    <i class="fas fa-paper-plane me-2"></i> Send Message
+                                </button>
+                                <button type="reset" class="btn reset-btn ms-3">
+                                    <i class="fas fa-redo me-2"></i> Reset Form
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: DEPARTMENT CONTACTS -->
+    <section class="department-contacts-section section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-10 mx-auto text-center">
+                    <h2 class="section-title">Department Contacts</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-intro">Contact specific departments for program-related queries</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- Computer Science -->
+                <div class="col-md-4 mb-4">
+                    <div class="dept-contact-card">
+                        <div class="dept-header">
+                            <div class="dept-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h5>Computer Science</h5>
+                        </div>
+                        <div class="dept-details">
+                            <p><i class="fas fa-user-tie"></i> <strong>Head:</strong> Dr. Ali Khan</p>
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +92-48-1234573</p>
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> cs@gctbhakkar.edu.pk</p>
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> IT Block, 2nd Floor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Electrical Engineering -->
+                <div class="col-md-4 mb-4">
+                    <div class="dept-contact-card">
+                        <div class="dept-header">
+                            <div class="dept-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h5>Electrical Engineering</h5>
+                        </div>
+                        <div class="dept-details">
+                            <p><i class="fas fa-user-tie"></i> <strong>Head:</strong> Dr. Ahmed Raza</p>
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +92-48-1234574</p>
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> ee@gctbhakkar.edu.pk</p>
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> EE Block, 1st Floor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mechanical Engineering -->
+                <div class="col-md-4 mb-4">
+                    <div class="dept-contact-card">
+                        <div class="dept-header">
+                            <div class="dept-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h5>Mechanical Engineering</h5>
+                        </div>
+                        <div class="dept-details">
+                            <p><i class="fas fa-user-tie"></i> <strong>Head:</strong> Dr. Usman Ali</p>
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +92-48-1234575</p>
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> me@gctbhakkar.edu.pk</p>
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> ME Block, Ground Floor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Civil Engineering -->
+                <div class="col-md-4 mb-4">
+                    <div class="dept-contact-card">
+                        <div class="dept-header">
+                            <div class="dept-icon">
+                                <i class="fas fa-hard-hat"></i>
+                            </div>
+                            <h5>Civil Engineering</h5>
+                        </div>
+                        <div class="dept-details">
+                            <p><i class="fas fa-user-tie"></i> <strong>Head:</strong> Dr. Bilal Ahmed</p>
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +92-48-1234576</p>
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> ce@gctbhakkar.edu.pk</p>
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> CE Block, 1st Floor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DAE Programs -->
+                <div class="col-md-4 mb-4">
+                    <div class="dept-contact-card">
+                        <div class="dept-header">
+                            <div class="dept-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <h5>DAE Programs</h5>
+                        </div>
+                        <div class="dept-details">
+                            <p><i class="fas fa-user-tie"></i> <strong>Coordinator:</strong> Engr. Shahid Mahmood</p>
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +92-48-1234577</p>
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> dae@gctbhakkar.edu.pk</p>
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> Technical Block</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Short Courses -->
+                <div class="col-md-4 mb-4">
+                    <div class="dept-contact-card">
+                        <div class="dept-header">
+                            <div class="dept-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <h5>Short Courses</h5>
+                        </div>
+                        <div class="dept-details">
+                            <p><i class="fas fa-user-tie"></i> <strong>Coordinator:</strong> Mr. Zafar Iqbal</p>
+                            <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +92-48-1234578</p>
+                            <p><i class="fas fa-envelope"></i> <strong>Email:</strong> courses@gctbhakkar.edu.pk</p>
+                            <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> Continuing Education Center</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: LOCATION MAP -->
+    <section class="map-section section-padding">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-10 mx-auto text-center">
+                    <h2 class="section-title">Our Location</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-intro">Find us on Google Maps or get directions to our campus</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <!-- Map Container -->
+                    <div class="map-container">
+                        <div id="campusMap"></div>
+                        <div class="map-overlay">
+                            <div class="map-info">
+                                <h5><i class="fas fa-map-marker-alt text-danger"></i> GCT Bhakkar Campus</h5>
+                                <p>Darya Khan Road, Bhakkar, Punjab, Pakistan</p>
+                                <div class="map-actions">
+                                    <a href="https://maps.google.com/?q=31.625825,71.061483" target="_blank" class="btn map-btn">
+                                        <i class="fas fa-directions me-2"></i> Get Directions
+                                    </a>
+                                    <button id="shareLocation" class="btn map-btn ms-2">
+                                        <i class="fas fa-share-alt me-2"></i> Share Location
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Transportation Info -->
+                    <div class="transportation-info mt-5">
+                        <h4 class="text-center mb-4">How to Reach GCT Bhakkar</h4>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <div class="transport-card">
+                                    <i class="fas fa-car"></i>
+                                    <h5>By Car</h5>
+                                    <p>From Lahore: Take Motorway M-3, exit at Bhakkar interchange</p>
+                                    <p><strong>Travel Time:</strong> ~3 hours</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="transport-card">
+                                    <i class="fas fa-bus"></i>
+                                    <h5>By Bus</h5>
+                                    <p>Regular bus service from Lahore, Islamabad, Multan</p>
+                                    <p><strong>Nearest Terminal:</strong> Bhakkar Bus Stand</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="transport-card">
+                                    <i class="fas fa-train"></i>
+                                    <h5>By Train</h5>
+                                    <p>Nearest railway station: Bhakkar Railway Station</p>
+                                    <p><strong>Distance from Campus:</strong> 5 km</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: VISIT US -->
+    <section class="visit-section section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="visit-card">
+                        <div class="row align-items-center">
+                            <div class="col-lg-8">
+                                <div class="visit-content">
+                                    <h2>Schedule a Campus Visit</h2>
+                                    <p class="lead">Experience our campus firsthand. Book a guided tour to explore our facilities, meet faculty, and get a feel for campus life.</p>
+                                    
+                                    <div class="visit-features">
+                                        <div class="feature-item">
+                                            <i class="fas fa-calendar-check"></i>
+                                            <div>
+                                                <h6>Guided Tours</h6>
+                                                <p>Monday to Friday, 10:00 AM - 2:00 PM</p>
+                                            </div>
+                                        </div>
+                                        <div class="feature-item">
+                                            <i class="fas fa-user-graduate"></i>
+                                            <div>
+                                                <h6>Student Ambassadors</h6>
+                                                <p>Current students will show you around</p>
+                                            </div>
+                                        </div>
+                                        <div class="feature-item">
+                                            <i class="fas fa-clipboard-list"></i>
+                                            <div>
+                                                <h6>Information Session</h6>
+                                                <p>Q&A with admissions counselors</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="visit-actions mt-4">
+                                        <button class="btn visit-btn me-3" data-bs-toggle="modal" data-bs-target="#visitModal">
+                                            <i class="fas fa-calendar-alt me-2"></i> Book a Visit
+                                        </button>
+                                        <a href="campus.html" class="btn tour-btn">
+                                            <i class="fas fa-video me-2"></i> Virtual Tour
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="visit-image">
+                                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                         alt="Campus Tour" class="img-fluid rounded">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="mb-3">
+                        <img src="https://img.icons8.com/color/48/000000/university-campus.png" alt="GCT Logo" class="me-2" style="height: 40px;">
+                        GCT Bhakkar
+                    </h5>
+                    <p>Government College of Technology, Bhakkar</p>
+                    <p>Excellence in Technical Education Since 2005</p>
+                    <p><i class="fas fa-map-marker-alt me-2"></i> Darya Khan Road, Bhakkar, Punjab, Pakistan</p>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="home.html"><i class="fas fa-chevron-right me-2"></i>Home</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right me-2"></i>About Us</a></li>
+                        <li><a href="departments.html"><i class="fas fa-chevron-right me-2"></i>Departments</a></li>
+                        <li><a href="admissions.html"><i class="fas fa-chevron-right me-2"></i>Admissions</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right me-2"></i>Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="mb-3">Connect With Us</h5>
+                    <div class="social-icons-large">
+                        <a href="#" class="social-icon facebook">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="#" class="social-icon twitter">
+                            <i class="fab fa-twitter"></i>
+                            <span>Twitter</span>
+                        </a>
+                        <a href="#" class="social-icon linkedin">
+                            <i class="fab fa-linkedin-in"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="#" class="social-icon instagram">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="#" class="social-icon youtube">
+                            <i class="fab fa-youtube"></i>
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                    
+                    <div class="newsletter mt-4">
+                        <h6>Newsletter Signup</h6>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your email">
+                            <button class="btn newsletter-btn" type="button">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 footer-divider">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; <span id="currentYear"></span> Government College of Technology, Bhakkar. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">
+                        <a href="#" class="footer-link">Privacy Policy</a> | 
+                        <a href="#" class="footer-link">Terms of Use</a> | 
+                        <a href="#" class="footer-link">Sitemap</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Visit Modal -->
+    <div class="modal fade" id="visitModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Schedule Campus Visit</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="visitForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Name *</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Email *</label>
+                                <input type="email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Phone *</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Preferred Date *</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Group Size</label>
+                            <select class="form-select">
+                                <option>Individual</option>
+                                <option>Family (2-4 people)</option>
+                                <option>School Group (5-10 students)</option>
+                                <option>Large Group (10+ people)</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Special Requirements</label>
+                            <textarea class="form-control" rows="3" placeholder="Any special accommodations or requests"></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn submit-btn">
+                                <i class="fas fa-calendar-check me-2"></i> Submit Request
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="../js/home.js"></script>
+    <script src="../js/contact.js"></script>
+</body>
+</html>

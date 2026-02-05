@@ -75,18 +75,19 @@ h5 {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: brightness(0.7);
+    filter: brightness(0.7) blur(2px);
+    transform: scale(1.1);
 }
 
 .carousel-caption {
     bottom: 30%;
     text-align: left;
     padding: 30px 40px;
-    background: rgba(0, 84, 97, 0.8);
+    background: transparent;
     border-radius: 15px;
     max-width: 800px;
     margin: 0 auto;
-    backdrop-filter: blur(5px);
+    backdrop-filter: none;
 }
 
 .carousel-caption h1 {
@@ -102,18 +103,24 @@ h5 {
     color: var(--light-bg);
 }
 
+.carousel-caption h1 span {
+    color: var(--primary-light);
+    font-weight: 800;
+}
+
 .explore-btn {
-    background-color: var(--primary-light);
-    color: white;
+    background-color: var(--white);
+    color: var(--primary-dark);
     padding: 12px 35px;
     border: none;
     border-radius: 50px;
-    font-weight: 600;
+    font-weight: 30;
     transition: all 0.3s ease;
 }
 
 .explore-btn:hover {
-    background-color: var(--primary);
+    background-color: var(--primary-light);
+    color: var(--white);
     transform: translateY(-3px);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
 }
@@ -159,18 +166,19 @@ h5 {
 
 .stat-item {
     text-align: center;
-    padding: 30px 20px;
+    padding: 20px 10px;
     transition: all 0.3s ease;
     border-radius: 15px;
-    margin-bottom: 20px;
-    /* Spacing for mobile */
+    margin-bottom: 0;
+    /* Spacing handled by grid gutter */
     background-color: rgba(255, 255, 255, 0.05);
     /* Low Color (Even) */
     border: 1px solid rgba(255, 255, 255, 0.05);
+    height: 100%;
 }
 
-/* High Color (Odd: 1st, 3rd) */
-.stat-item:nth-child(odd) {
+/* High Color (Odd column children) */
+.col-md-3:nth-child(odd) .stat-item {
     background-color: rgba(255, 255, 255, 0.15);
     border-color: rgba(255, 255, 255, 0.15);
 }
@@ -183,13 +191,13 @@ h5 {
 }
 
 .stat-icon {
-    font-size: 2.5rem;
-    margin-bottom: 25px;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
     color: var(--primary);
     background-color: var(--white);
-    width: 80px;
-    height: 80px;
-    line-height: 80px;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
     border-radius: 50%;
     margin-left: auto;
     margin-right: auto;
@@ -201,7 +209,7 @@ h5 {
 }
 
 .stat-number {
-    font-size: 3.5rem;
+    font-size: 2.5rem;
     font-weight: 700;
     margin-bottom: 10px;
     color: var(--white);
@@ -210,7 +218,7 @@ h5 {
 }
 
 .stat-label {
-    font-size: 1.1rem;
+    font-size: 0.9rem;
     color: rgba(255, 255, 255, 0.9);
     font-weight: 500;
     text-transform: uppercase;
@@ -330,7 +338,7 @@ h5 {
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
     transition: all 0.4s ease;
     height: 100%;
-    margin-bottom: 30px;
+    margin-bottom: 0;
 }
 
 .department-card:hover {
@@ -377,10 +385,67 @@ h5 {
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
+/* Why Choose Us Section */
+.why-choose-us-section {
+    padding: 100px 0;
+    background-color: var(--white);
+}
+
+.feature-box {
+    padding: 30px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    height: 100%;
+    border-bottom: 4px solid transparent;
+    text-align: center;
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    border-bottom-color: var(--primary);
+}
+
+.feature-img-container {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 25px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border: 5px solid var(--light-bg);
+}
+
+.feature-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-box:hover .feature-img {
+    transform: rotate(360deg) scale(1.1);
+}
+
+.feature-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--primary-dark);
+}
+
+.feature-text {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
 /* Campus Life Section */
 .campus-life-section {
     padding: 100px 0;
-    background-color: var(--white);
+    background-color: var(--light-bg);
 }
 
 .campus-intro {
@@ -481,36 +546,12 @@ h5 {
     width: 20px;
 }
 
-.gallery-item {
-    position: relative;
-    overflow: hidden;
-    border-radius: 10px;
-}
 
-.gallery-item img {
-    transition: transform 0.5s ease;
-}
-
-.gallery-item:hover img {
-    transform: scale(1.05);
-}
-
-.gallery-caption {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: rgba(0, 84, 97, 0.8);
-    color: white;
-    padding: 10px;
-    text-align: center;
-    font-weight: 500;
-}
 
 /* Campus Highlights */
 .highlights-section {
     padding: 100px 0;
-    background-color: var(--light-bg);
+    background-color: var(--white);
 }
 
 .highlight-card {
